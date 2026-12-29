@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "core": [], "relay": ["core"], "api": ["core", "relay"],
+    "catalog": ["api"], "archive": []
+  },
+  "events": [
+    {"id":"e4","service":"catalog","at":"2026-01-01T00:01:40Z","state":"DOWN"},
+    {"id":"e1","service":"core","at":"2026-01-01T00:00:00Z","state":"DOWN"},
+    {"id":"e2","service":"relay","at":"2026-01-01T00:00:40Z","state":"DOWN"},
+    {"id":"e3","service":"api","at":"2026-01-01T00:01:00Z","state":"DOWN"},
+    {"id":"e2","service":"relay","at":"2025-12-31T21:00:40-03:00","state":"DOWN"},
+    {"id":"e5","service":"archive","at":"2026-01-01T00:03:00Z","state":"DOWN"},
+    {"id":"e6","service":"core","at":"2026-01-01T00:04:00Z","state":"UP"}
+  ]
+}
